@@ -1,19 +1,44 @@
 Showing or Hiding fields in Microsoft Dynamics CRM can be controlled by Business Rules (Dynamics 2013 or later) or JavaScript. The benefit to using JavaScript is the ability to hide multiple fields at once, or even entire sections/tabs. Meanwhile, Business Rules require you to change the visibility on individual fields, which can be time consuming and difficult to manage.
 
-**Show / Hide Field**
+```javascript
+CRM.showField(field, visible);                                // Show or hide a single field
+CRM.showSection(tab, section, visible);                       // Show or hide an entire section
+CRM.showTab(tab, visible);                                    // Show or hide a tab
+CRM.showFieldArray(fieldArray, visible);                      // Show or hide all fields in an array
+```
 
-`CRM.showfield (field, visible);`
+Input paramater Definitions
 
-* **Parameter 1** - Field schema name, should be enclosed in quotes ("new_account")
-* **Parameter 2** - Boolean to indicate if the field should be visible (true or false)
+|Parameter Name         | Type               |    Notes                 |
+|-----------------------|--------------------|--------------------------|
+| field                 |   string           |  schema name of field    |
+| tab                   |   string           | Name of tab on form      |
+| section               |   string           | Name of section          |
+| visible               |  boolean           | true or false            |
 
-`EXAMPLE:  CRM.showField("new_example", false);                     //This will hide a custom field named "example".`
+When inputting paramaters, always be sure to use the schema name or ID, rather than the display name. You can find the schema names in the field / control sections of the form editor if you do not know them. If a field or section does not exist on the form, a message will print to the console log notifying you of which control does not exist. No other visible error will be thrown.
+
 ***
+## EXAMPLES
 
-Show / Hide Section
+```javascript
+// shows a field that was otherwise hidden
+CRM.showField("telephone1", true);
+```
 
+```javascript
+// Hides an entire section on a form by giving tab name, section name, and the boolean
+CRM.showSection("Summary", "Summary_section_3", false);
+```
 
-Show / Hide Tab
+```javascript
+// Creates an array of fields and passes them into the function to hide all at once
+var fieldsToHide = [
+    "telephone1",
+    "new_businessphone",
+    "description",
+    "new_country"
+];
 
-Show / Hide Array of Fields
-
+CRM.showFieldArray(fieldsToHide, false);
+```
