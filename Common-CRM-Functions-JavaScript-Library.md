@@ -1,4 +1,4 @@
-# Common CRM Functions JavaScript Library
+# Microsoft Dynamics CRM JavaScript Library
 The Common CRM Functions JavaScript library is designed for Microsoft Dynamics CRM Administrators or Developers who would like an easy way to complete customizations in CRM without having to worry about all of the syntax of the XRM structure. It gives easy to use functions to complete a wide array of actions, the combination of which can solve most issues facing a CRM deployment. 
 
 This wiki will give an explanation of each function, and the input parameters needed to for it to run successfully. There are some important notes on this library.
