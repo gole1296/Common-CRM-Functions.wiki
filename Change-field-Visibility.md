@@ -7,7 +7,9 @@ CRM.showTab(tab, visible);                                    // Show or hide a 
 CRM.showFieldArray(fieldArray, visible);                      // Show or hide all fields in an array
 ```
 
-Input paramater Definitions
+***
+
+## INPUT PARAMETERS
 
 |Parameter Name         | Type               |    Notes                 |
 |-----------------------|--------------------|--------------------------|
@@ -26,10 +28,18 @@ When inputting paramaters, always be sure to use the schema name or ID, rather t
 CRM.showField("telephone1", true);
 ```
 
+
 ```javascript
 // Hides an entire section on a form by giving tab name, section name, and the boolean
 CRM.showSection("Summary", "Summary_section_3", false);
 ```
+
+
+```javascript
+// Shows the entire summary tab if it was hidden
+CRM.showTab("Summary", true);
+```
+
 
 ```javascript
 // Creates an array of fields and passes them into the function to hide all at once
@@ -42,3 +52,4 @@ var fieldsToHide = [
 
 CRM.showFieldArray(fieldsToHide, false);
 ```
+
