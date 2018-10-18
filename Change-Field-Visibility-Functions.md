@@ -18,7 +18,7 @@ CRM.showFieldArray(fieldArray, visible);                      // Show or hide al
 | section               |   string           | Name of section          |
 | visible               |  boolean           | true or false            |
 
-When inputting paramaters, always be sure to use the schema name or ID, rather than the display name. You can find the schema names in the field / control sections of the form editor if you do not know them. If a field or section does not exist on the form, a message will print to the console log notifying you of which control does not exist. No other visible error will be thrown.
+When inputting parameters, always be sure to use the schema name or ID, rather than the display name. You can find the schema names in the field / control sections of the form editor if you do not know them. If a field or section does not exist on the form, a message will print to the console log notifying you of which control does not exist. No other visible error will be thrown.
 
 ***
 ## EXAMPLES
