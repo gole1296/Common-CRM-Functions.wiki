@@ -98,3 +98,16 @@ CRM.filterLookup("new_primarycontact", "customerid", "new_account");
 // 'customerid' is the schema name of the lookup to my Account record. So this is my reference field for the filter
 // 'new_account' is the schema name of the field on the Contact entity that links it to an Account record. This is the field I am checking using the value of my reference field to apply the filter
 ```
+***
+## Form Reload and Refresh
+```javascript
+CRM.formRefresh(type);      // Either refreshes or reloads the current form
+```
+|Parameter Name    | Type         |    Notes                           |
+|------------------|--------------|------------------------------------|
+| type             |  integer     | 1 = Refresh  <br>    2 = Reload    |
+
+The function should be passed in either a '1' or a '2' integer to indicate the type of form refresh you would like to have occur. If possible, I always recommending doing just a refresh as it is quicker and less obtrusive than a full form reload. To avoid prompts or errors, ensure the record is saved before refreshing or reloading.
+
+1. Refresh - This will refresh just the body of the form, while leaving headers, footers, and web resources alone. 
+2. Reload - this will reaload the entire window, and is similiar to hitting F5 on your browser
