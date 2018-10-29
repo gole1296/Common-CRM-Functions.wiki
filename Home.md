@@ -10,5 +10,7 @@ This wiki will give an explanation of each function, and the input parameters ne
 2) Many of the functions have built in fail-safes, preventing them from running and throwing an error if a field is not present or incorrect information was passed in. Most, if not all, of these fail-safes will create an entry in your console log indicating what function was bypassed and why. While not perfect, it should help avoid common mistakes.
 3) I am not a developer. I did not write a line of code in my life until the past few years when I began work as a functional CRM Administrator. Many of these functions have been created with the help of other webistes and tutorials, then tweaked by me. The code may be ugly, but it works. And really, who cares how the sausage is made as long as it tastes good.
 
-[Field Visibility Functions](https://github.com/gole1296/Common-CRM-Functions/wiki/Change-field-Visibility)
+[Field Visibility Functions](https://github.com/gole1296/Common-CRM-Functions/wiki/Change-Field-Visibility-Functions) <br>
+[Page / Browser Context Functions](https://github.com/gole1296/Common-CRM-Functions/wiki/Page---Browser-Context-Functions)<br>
+[Miscellaneous Functions](https://github.com/gole1296/Common-CRM-Functions/wiki/Miscellaneous-Functions)<br>
 
