@@ -1,11 +1,11 @@
 Fields can easily be marked as read only via Business Rules in Dynamics CRM 2013 and beyond. However, it becomes much more difficult to use Business Rules once you have a large number of fields to update. The interface can quickly become burdensome and clunky. The following functions allow you to set not only fields, but tabs / sections / whole forms as read only with a single line of code.<br><br>
 **IMPORTANT** - Client side scripting like this is not a secure way to lock down fields. If you have sensitive information (like Social Security numbers) that need strict controls, you should use Field Security within CRM to lock down the field by user
 <br>
-[Single Field Locking](https://github.com/gole1296/Common-CRM-Functions/wiki/_new#set-a-field-to-be-read-only-non-editable)<br>
-[Lock an Array of Fields](https://github.com/gole1296/Common-CRM-Functions/wiki/_new#set-an-array-of-fields-to-be-read-only)<br>
-[Lock All Fields in a Section](https://github.com/gole1296/Common-CRM-Functions/wiki/_new#set-all-fields-in-a-section-to-be-read-only)<br>
-[Lock All Fields in a Tab](https://github.com/gole1296/Common-CRM-Functions/wiki/_new#set-all-fields-in-a-tab-to-be-read-only)<br>
-[Lock All Fields on Form](https://github.com/gole1296/Common-CRM-Functions/wiki/_new#set-all-fields-on-the-form-to-be-read-only)<br><br>
+[Single Field Locking](https://github.com/gole1296/Common-CRM-Functions/wiki/set-a-field-to-be-read-only-non-editable)<br>
+[Lock an Array of Fields](https://github.com/gole1296/Common-CRM-Functions/wiki/Read-Only-and-Editable-Fields#set-an-array-of-fields-to-be-read-only)<br>
+[Lock All Fields in a Section](https://github.com/gole1296/Common-CRM-Functions/wiki/set-all-fields-in-a-section-to-be-read-only)<br>
+[Lock All Fields in a Tab](https://github.com/gole1296/Common-CRM-Functions/wiki/set-all-fields-in-a-tab-to-be-read-only)<br>
+[Lock All Fields on Form](https://github.com/gole1296/Common-CRM-Functions/wiki/set-all-fields-on-the-form-to-be-read-only)<br><br>
 ## Set a field to be Read Only (Non-Editable)
 <br>
 
