@@ -111,3 +111,66 @@ The function should be passed in either a '1' or a '2' integer to indicate the t
 
 1. Refresh - This will refresh just the body of the form, while leaving headers, footers, and web resources alone. 
 2. Reload - this will reaload the entire window, and is similiar to hitting F5 on your browser
+
+***
+## Field / Tab / Section Exists
+```javascript
+CRM.fieldExists(field);                  //Returns true if field is on form
+CRM.tabExists(tab);                      //Returns true if tab exists on form
+CRM.sectionExists(tab, section);         //Returns tue if section exists in tab on form
+```
+|Parameter Name         | Type               |    Notes                 |
+|-----------------------|--------------------|--------------------------|
+| field                 |   string           |  schema name of field    |
+| tab                   |   string           |  tab ID                  |
+| section               |   string           |  section ID              |
+
+The function returns true if the given control exists on the form, and false if it does not. Helpful for doing a quick check before executing some other code. These functions are also used by almost every other function in this library, to prevent error alerts from popping up.
+
+***
+## Set or Clear notification Bar on Form
+```javascript
+CRM.notificationBar(message, type, ID);         //Set a notification bar on the form
+CRM.clearNotification(ID);                      //Clear the notification bar with the given ID
+```
+|Parameter Name         | Type               |    Notes                                      |
+|-----------------------|--------------------|-----------------------------------------------|
+| message               |   string           |  Message to be displayed in bar               |
+| type                  |   string           |  "INFORMATION" <BR> "WARNING" <BR> "ERROR"    |
+| ID                    |   string           |  unique ID of the warning (ex: "1")           |
+
+The notification bar displays just below the header of the form, but above any other sections. You can have multiple notification bars displaying on a single record, and each "type" will show a different icon (or in the case of "INFORMATION", no icon). The notification bar will always be a yellow bar. The clear notification function will remove it from the form.
+
+***
+## Field Warning
+```javascript
+CRM.fieldWarning(field, message);         //Sets a warning on the field. Prevents the record from saving while active
+```
+|Parameter Name         | Type               |    Notes                                      |
+|-----------------------|--------------------|-----------------------------------------------|
+| field                 |   string           |  schema name of field                         |
+| message               |   string           |  Message to display in warning to user        |
+
+This functionality is also available in Business Rules from CRM 2013 onward. It will display a warning message directly on a field on the form, and will prevent the form from saving while active. Set it to trigger on change of the field so that it will clear if a user fixes their error
+
+***
+## Open Form
+```javascript
+CRM.openForm(formName);         //Opens the form with the given name
+```
+|Parameter Name         | Type               |    Notes                                      |
+|-----------------------|--------------------|-----------------------------------------------|
+| formName              |   string           |  string value of the form name                |
+
+The function will take the string value name of the form passed to it and navigate to the form, provided it exists and is not the form currently in use.
+
+***
+## Security Role Check
+```javascript
+CRM.roleCheck(roleGUID);         //Check if current user has security role assigned
+```
+|Parameter Name         | Type               |    Notes                                      |
+|-----------------------|--------------------|-----------------------------------------------|
+| roleGUID              |   string           |  GUID of the security role to check           |
+
+This function will first return an array of all security roles assigned to the current user, then cycle through them to look for a match (based on GUID) to the one provided as a parameter. If it finds a match, it will return true. If not, it will return false.
