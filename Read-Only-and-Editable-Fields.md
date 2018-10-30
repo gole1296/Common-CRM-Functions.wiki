@@ -92,7 +92,7 @@ Same as above, but for all fields in an entire tab
 
 ```javascript
 function lockedSectionTest() {
-     CRM.setReadOnlySection("tab_6", false);   //Set all fields in Tab 6 to editable
+     CRM.setReadOnlyTab("tab_6", false);   //Set all fields in Tab 6 to editable
 }
 
 ````
