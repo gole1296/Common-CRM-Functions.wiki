@@ -107,7 +107,7 @@ CRM.formRefresh(type);      // Either refreshes or reloads the current form
 |------------------|--------------|------------------------------------|
 | type             |  integer     | 1 = Refresh  <br>    2 = Reload    |
 
-The function should be passed in either a '1' or a '2' integer to indicate the type of form refresh you would like to have occur. If possible, I always recommending doing just a refresh as it is quicker and less obtrusive than a full form reload. To avoid prompts or errors, ensure the record is saved before refreshing or reloading.
+The function should be passed in either a 1 or a 2 integer to indicate the type of form refresh you would like to have occur. If possible, I always recommending doing just a refresh as it is quicker and less obtrusive than a full form reload. To avoid prompts or errors, ensure the record is saved before refreshing or reloading.
 
 1. Refresh - This will refresh just the body of the form, while leaving headers, footers, and web resources alone. 
 2. Reload - this will reaload the entire window, and is similiar to hitting F5 on your browser
@@ -163,14 +163,3 @@ CRM.openForm(formName);         //Opens the form with the given name
 | formName              |   string           |  string value of the form name                |
 
 The function will take the string value name of the form passed to it and navigate to the form, provided it exists and is not the form currently in use.
-
-***
-## Security Role Check
-```javascript
-CRM.roleCheck(roleGUID);         //Check if current user has security role assigned
-```
-|Parameter Name         | Type               |    Notes                                      |
-|-----------------------|--------------------|-----------------------------------------------|
-| roleGUID              |   string           |  GUID of the security role to check           |
-
-This function will first return an array of all security roles assigned to the current user, then cycle through them to look for a match (based on GUID) to the one provided as a parameter. If it finds a match, it will return true. If not, it will return false.
