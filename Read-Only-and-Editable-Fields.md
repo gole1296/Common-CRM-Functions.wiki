@@ -56,10 +56,11 @@ function lockedArrayTest() {
 <br>
 
 ```javascript
-CRM.setReadOnlySection(sectionName, locked);          // Set all fields in section as editable or read only
+CRM.setReadOnlySection(tabName, sectionName, locked);          // Set all fields in section as editable or read only
 ```
 |Parameter Name         | Type               |    Notes                 |
 |-----------------------|--------------------|--------------------------|
+| tabName               |   string           |  tab ID                  |
 | sectionName           |   string           |  section ID              |
 | locked                |   boolean          |  * true = Read-Only<br> * false = Editable    |
 
@@ -69,7 +70,7 @@ This function loops through all of the controls on the form, and checks to see i
 
 ```javascript
 function lockedSectionTest() {
-     CRM.setReadOnlySection("tab_6_section_2", false);   //Set all fields in Section 2 of Tab 6 to editable
+     CRM.setReadOnlySection("tab_6", "tab_6_section_2", false);   //Set all fields in Section 2 of Tab 6 to editable
 }
 
 ````
